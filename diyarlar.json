@@ -1,0 +1,12 @@
+{
+ "_not": "Diyar listesi (2026-12-07). site_yap.py bunu docs/site/diyarlar.json olarak koyar, site_gonder.ps1 yayimlar; oyun her acilista okur. Yeni diyar: bir satir ekle. closed: true = bakimda gosterir. region: eu, na, sa, asia, oce.",
+ "realms": [
+  {
+   "id": "tanura",
+   "name": "Tanura",
+   "host": "play.keepopgames.com",
+   "port": 7777,
+   "region": "eu"
+  }
+ ]
+}

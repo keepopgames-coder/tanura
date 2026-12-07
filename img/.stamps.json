@@ -1,0 +1,39 @@
+{
+ "hero": "656618:1796553113",
+ "shot_boss_gloam_3": "259195:1796486890",
+ "shot_boss_gloam_7": "229220:1796486890",
+ "shot_cinderfall_1": "339182:1796486890",
+ "shot_harbour_night_2": "343662:1796486890",
+ "shot_land_house_1": "152035:1796551200",
+ "shot_pvp_bloodfield_5": "251863:1796486890",
+ "shot_ride_greenreach_2": "143038:1796486890",
+ "shot_sea_sailing_2": "92038:1796486890",
+ "shot_secret_room_2": "166651:1796551200",
+ "shot_snow_frostspire_3": "218906:1796486890",
+ "shot_veilwood_dusk_3": "235224:1796486890",
+ "shot_weapon_glow_3": "125035:1796551200",
+ "class_warrior": "205691:1794845800",
+ "class_rogue": "205691:1794845800",
+ "class_mage": "205691:1794845800",
+ "class_priest": "205691:1794845800",
+ "_sizes": {
+  "warrior": [
+   208,
+   224
+  ],
+  "rogue": [
+   144,
+   204
+  ],
+  "mage": [
+   200,
+   224
+  ],
+  "priest": [
+   180,
+   204
+  ]
+ },
+ "trailer": "123675027:1796540461",
+ "_figs": "{\"mage\": [\"body_light\", \"head_light\", \"f_eyes_0\", \"f_hair_5_4\", \"f_a_cloth_armor_30\", \"f_a_cloth_pants_30\", \"f_a_cloth_gloves_30\", \"f_a_cloth_boots_30\", \"f_w_staff_47\", \"f_cape_0_1\"], \"priest\": [\"body_light\", \"head_light\", \"f_eyes_0\", \"f_hair_2_6\", \"f_a_chain_armor_30\", \"f_a_chain_pants_30\", \"f_a_chain_gloves_30\", \"f_a_chain_boots_30\", \"f_w_mace_42\", \"f_s_0_33\", \"f_cape_0_1\"], \"rogue\": [\"body_light\", \"head_light\", \"f_eyes_0\", \"f_hair_3_2\", \"f_a_leather_armor_30\", \"f_a_leather_pants_30\", \"f_a_leather_gloves_30\", \"f_a_leather_boots_30\", \"f_w_bow_45\", \"f_cape_0_1\"], \"warrior\": [\"body_light\", \"head_light\", \"f_eyes_0\", \"f_hair_1_0\", \"f_a_plate_armor_30\", \"f_a_plate_pants_30\", \"f_a_plate_gloves_30\", \"f_a_plate_boots_30\", \"f_w_sword_40\", \"f_s_0_40\", \"f_cape_0_1\"]}"
+}
